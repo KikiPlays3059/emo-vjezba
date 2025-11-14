@@ -1,0 +1,22 @@
+.omotac{
+width: 500px;
+border: solid black;
+border-radius: 50px;
+align-items: center;
+display: flex;
+flex-direction: column;
+}
+
+.slika{
+    width: 300px;
+    height: 200px;
+    border: solid: black;
+    box-shadow: 0px 4px 20px black;
+    border: solid black;
+    box-shadow: 0px 4px 20px black;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+}
+     
